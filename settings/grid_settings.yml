@@ -1,0 +1,30 @@
+# Hyperparameter grids (example grids that include the values in settings/models.yml).
+# Every combination is evaluated with stratified 5-fold cross-validation.
+
+GradientBoostingSurvivalAnalysis:
+    random_state: [0]
+    loss: [coxph]
+    max_depth: [2, 3]
+    learning_rate: [0.02, 0.1]
+    n_estimators: [100, 500]
+    max_features: [0.1, 0.25]
+RandomSurvivalForest:
+    random_state: [0]
+    max_depth: [2, 3]
+    n_estimators: [500]
+    max_features: [0.25, 0.5]
+    min_samples_leaf: [50]
+ExtraSurvivalTrees:
+    random_state: [0]
+    max_depth: [2, 3]
+    n_estimators: [500]
+    max_features: [0.25, 0.5]
+    min_samples_leaf: [75]
+CoxnetSurvivalAnalysis:
+    n_alphas: [50, 100]
+    l1_ratio: [0.1, 0.5, 0.8]
+    max_iter: [2000]
+    fit_baseline_model: [True]
+CoxPHSurvivalAnalysis:
+    alpha: [2, 10, 50]
+    n_iter: [2000]

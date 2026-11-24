@@ -1,0 +1,6 @@
+# All 25 predictors of cohort 1 (22 common + 3 available in cohort 1 only).
+Numerical: [NumVar_1, NumVar_2, NumVar_3, NumVar_4]
+Boolean: [BinVar_1, BinVar_2, BinVar_3, BinVar_4, BinVar_5, BinVar_6]
+Ordinal: [OrdVar_1, OrdVar_2, OrdVar_3, OrdVar_4, OrdVar_5, OrdVar_6, OrdVar_7, OrdVar_8,
+          OrdVar_9, OrdVar_10, OrdVar_11, OrdVar_12, OrdVar_13, OrdVar_14]
+Categorical: [CatVar_1]   # exposure group C1-C4
