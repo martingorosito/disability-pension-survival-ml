@@ -1,5 +1,7 @@
 # Disability pension during emerging adulthood: survival analysis and machine learning
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020317.svg)](https://doi.org/10.5281/zenodo.25020317)
+
 Code accompanying the paper:
 
 > Gorosito, M. A., Berg, B., Yazidi, A., Hermansen, Å., Øiestad, B. E., Grotle, M., Richardsen, K. R.,
@@ -99,3 +101,6 @@ MIT (see `LICENSE`).
 ## Citation
 
 If you use this code, please cite the paper above.
+
+
+The code itself is archived on Zenodo: [10.5281/zenodo.25020317](https://doi.org/10.5281/zenodo.25020317) (all versions).
