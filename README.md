@@ -1,6 +1,6 @@
 # Disability pension during emerging adulthood: survival analysis and machine learning
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020317.svg)](https://doi.org/10.5281/zenodo.25020317)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020317.svg)](https://doi.org/10.5281/zenodo.25020317) [![tests](https://github.com/martingorosito/disability-pension-survival-ml/actions/workflows/tests.yml/badge.svg)](https://github.com/martingorosito/disability-pension-survival-ml/actions/workflows/tests.yml)
 
 Code accompanying the paper:
 
