@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Code for: Disability pension during emerging adulthood: Insights from the Young-HUNT study on psychological distress, chronic pain, and policy reform"
+type: software
+authors:
+  - family-names: "Gorosito"
+    given-names: "Martin A."
+    orcid: "https://orcid.org/0009-0000-1613-7253"
+repository-code: "https://github.com/martingorosito/disability-pension-survival-ml"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Disability pension during emerging adulthood: Insights from the Young-HUNT study on psychological distress, chronic pain, and policy reform"
+  authors:
+    - family-names: "Gorosito"
+      given-names: "Martin A."
+      orcid: "https://orcid.org/0009-0000-1613-7253"
+    - family-names: "Berg"
+      given-names: "Bjørnar"
+    - family-names: "Yazidi"
+      given-names: "Anis"
+    - family-names: "Hermansen"
+      given-names: "Åsmund"
+    - family-names: "Øiestad"
+      given-names: "Britt Elin"
+    - family-names: "Grotle"
+      given-names: "Margreth"
+    - family-names: "Richardsen"
+      given-names: "Kåre Rønn"
+    - family-names: "Haugerud"
+      given-names: "Hårek"
+  journal: "International Journal of Medical Informatics"
+  volume: 207
+  start: "106216"
+  year: 2026
+  doi: "10.1016/j.ijmedinf.2025.106216"
