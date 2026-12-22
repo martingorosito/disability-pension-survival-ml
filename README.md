@@ -38,8 +38,9 @@ time-to-event outcome), but:
   `cohort2`, and the outcome `Event` / `Time` (months);
 - event times are simulated from a proportional hazards model with random effects.
 
-**Results and figures in `results/` and `figures/` are produced from the toy data and do not match
-those in the paper.** Please refer to the paper for the actual results.
+**`results/` and `figures/` contain example outputs produced from the toy data (see the README in
+each folder for the settings used); they do not match those in the paper.** Please refer to the
+paper for the actual results.
 
 Other differences from the analysis in the paper:
 
@@ -56,14 +57,14 @@ Other differences from the analysis in the paper:
 
 ```
 ├── data/                   toy cohorts (generated, not tracked by git)
-├── figures/                figures produced by the notebooks
+├── figures/                figures produced by the notebooks (examples from the toy data)
 ├── notebooks/
 │   ├── 01_descriptives_km_cox.ipynb   events by exposure group, Kaplan-Meier curves, Cox models
 │   ├── 02_grid_search.ipynb           hyperparameter search (5-fold cross-validation)
 │   ├── 03_temporal_validation.ipynb   models developed on one cohort, validated on the other
 │   ├── 04_full_models.ipynb           models developed within each cohort with all predictors
 │   └── 05_explanations.ipynb          SurvSHAP(t) and hazard ratios
-├── results/                tables produced by the notebooks
+├── results/                tables produced by the notebooks (examples from the toy data)
 ├── settings/
 │   ├── dtypes_common.yml   the 22 predictors common to both cohorts
 │   ├── dtypes_cohort1.yml  all predictors of cohort 1

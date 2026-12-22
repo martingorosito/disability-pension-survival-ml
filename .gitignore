@@ -2,11 +2,7 @@
 data/*
 !data/README.md
 
-# Outputs produced by the notebooks
-results/*
-!results/README.md
-figures/*
-!figures/README.md
+# results/ and figures/ hold example outputs from the toy data and are committed
 
 # Python / Jupyter
 __pycache__/
